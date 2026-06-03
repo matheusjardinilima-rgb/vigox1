@@ -179,6 +179,7 @@ backdrop-filter:blur(10px);
 table{
 width:100%;
 border-collapse:collapse;
+min-width:700px;
 }
 
 th{
@@ -211,6 +212,53 @@ padding:50px;
 border-top:1px solid rgba(255,255,255,.1);
 color:#aaa;
 }
+
+/* =========================
+   RESPONSIVO MOBILE
+========================= */
+@media (max-width: 768px) {
+
+h1 {
+    font-size: 2.5rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    padding: 0 10px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.title {
+    font-size: 1.6rem;
+}
+
+.card {
+    padding: 18px;
+}
+
+/* botões empilhados */
+.buttons {
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn {
+    width: 90%;
+    text-align: center;
+}
+
+/* tabela mobile scroll */
+table {
+    min-width: 700px;
+}
+}
 </style>
 </head>
 
@@ -240,7 +288,7 @@ color:#aaa;
 
 <div class="card-grid">
 <div class="card">
-<h3>Rank Atual</h3>
+<h3>Rank</h3>
 <p>Grand Champion</p>
 </div>
 
@@ -256,7 +304,7 @@ color:#aaa;
 </div>
 </section>
 
-<section id="agenda">
+<section>
 <h2 class="title">📅 Agenda das Lives</h2>
 
 <div class="card">
@@ -306,61 +354,61 @@ color:#aaa;
 <tr>
 <td class="rank">#1</td>
 <td class="player">Zen</td>
-<td>🏆 Melhor do mundo atual • ⚡ Mecânica completa • 🧠 Controle absoluto • 🏅 Campeão RLCS</td>
+<td>🏆 Melhor do mundo • ⚡ Mecânica completa • 🧠 Controle absoluto</td>
 </tr>
 
 <tr>
 <td class="rank">#2</td>
 <td class="player">Monkey Moon</td>
-<td>🏆 Campeão mundial RLCS • 🧠 Game IQ europeu • ⚔️ Consistência extrema</td>
+<td>🏆 Campeão RLCS • 🧠 Game IQ alto • ⚔️ Consistência extrema</td>
 </tr>
 
 <tr>
 <td class="rank">#3</td>
 <td class="player">Vatira</td>
-<td>🧱 Melhor defensor do mundo • ⚔️ Challenges perfeitos • 🏆 Finalista de majors</td>
+<td>🧱 Defesa absurda • ⚔️ Challenges perfeitos • 🏆 Majors finais</td>
 </tr>
 
 <tr>
 <td class="rank">#4</td>
 <td class="player">Firstkiller</td>
-<td>⚡ Mecânico agressivo NA • 🎯 Dominante em 1v1 • 💥 Alto impacto competitivo</td>
+<td>⚡ Agressivo • 🎯 1v1 dominante • 💥 Impacto alto</td>
 </tr>
 
 <tr>
 <td class="rank">#5</td>
 <td class="player">BeastMode</td>
-<td>🚀 Jogador explosivo NA • ⚡ Transições rápidas • 🏆 Destaque em LANs</td>
+<td>🚀 Explosivo • ⚡ Transições rápidas • 🏆 LANs fortes</td>
 </tr>
 
 <tr>
 <td class="rank">#6</td>
 <td class="player">Atow</td>
-<td>🎨 Mecânicas criativas • ⚡ Solo plays fortes • 📈 Crescimento rápido</td>
+<td>🎨 Criativo • ⚡ Solo plays • 📈 Evolução rápida</td>
 </tr>
 
 <tr>
 <td class="rank">#7</td>
 <td class="player">RW9</td>
-<td>🎯 Melhor 1v1 do mundo • 🧠 Controle extremo • ⚡ Flicks impossíveis</td>
+<td>🎯 Melhor 1v1 • 🧠 Controle extremo • ⚡ Flicks insanos</td>
 </tr>
 
 <tr>
 <td class="rank">#8</td>
 <td class="player">Daniel</td>
-<td>🧠 Inteligência de jogo • 🎯 Forte em 1v1 • ⚡ Consistência alta</td>
+<td>🧠 Inteligente • 🎯 1v1 forte • ⚡ Consistência alta</td>
 </tr>
 
 <tr>
 <td class="rank">#9</td>
 <td class="player">Dralii</td>
-<td>📈 Jovem promessa RLCS • ⚡ Mecânica limpa • 🏆 Destaque internacional</td>
+<td>📈 Promessa RLCS • ⚡ Mecânica limpa • 🏆 Destaque</td>
 </tr>
 
 <tr>
 <td class="rank">#10</td>
 <td class="player">Oski</td>
-<td>⚡ Criatividade alta • 🎨 Mecânicas rápidas • 💥 Playmaker agressivo</td>
+<td>⚡ Criativo • 🎨 Rápido • 💥 Playmaker</td>
 </tr>
 
 </table>
