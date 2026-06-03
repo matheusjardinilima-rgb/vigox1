@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VigoZX1 | Rocket League Live</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--bg:#070712;
+--purple:#a855f7;
+--blue:#3b82f6;
+--white:#fff;
+}
+
+body{
+background:var(--bg);
+color:white;
+font-family:Poppins,sans-serif;
+overflow-x:hidden;
+}
+
+/* fundo neon */
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 30%, rgba(168,85,247,.25), transparent 30%),
+radial-gradient(circle at 80% 20%, rgba(59,130,246,.25), transparent 30%),
+radial-gradient(circle at 50% 80%, rgba(168,85,247,.15), transparent 40%);
+animation:move 8s infinite alternate;
+z-index:-2;
+}
+
+@keyframes move{
+from{transform:scale(1)}
+to{transform:scale(1.1)}
+}
+
+.grid{
+position:fixed;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,.04)1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.04)1px,transparent 1px);
+background-size:50px 50px;
+z-index:-1;
+}
+
+header{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-family:Orbitron;
+font-size:clamp(3rem,7vw,6rem);
+text-shadow:0 0 20px var(--purple);
+}
+
+.subtitle{
+color:#c084fc;
+margin-top:10px;
+font-size:1.3rem;
+}
+
+.tagline{
+margin-top:15px;
+color:#ddd;
+font-style:italic;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+gap:15px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 26px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-primary{
+background:linear-gradient(45deg,var(--purple),var(--blue));
+color:white;
+box-shadow:0 0 20px rgba(168,85,247,.5);
+}
+
+.btn-secondary{
+border:2px solid var(--purple);
+color:white;
+}
+
+.btn:hover{transform:translateY(-4px)}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+text-align:center;
+font-family:Orbitron;
+font-size:2.2rem;
+margin-bottom:50px;
+}
+
+/* cards */
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:15px;
+border:1px solid rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px rgba(168,85,247,.2);
+}
+
+.card h3{
+color:#c084fc;
+margin-bottom:10px;
+}
+
+/* progresso */
+.progress{
+background:#151525;
+border-radius:20px;
+overflow:hidden;
+height:25px;
+margin-top:20px;
+}
+
+.fill{
+height:100%;
+width:70%;
+background:linear-gradient(90deg,var(--purple),var(--blue));
+box-shadow:0 0 20px var(--purple);
+animation:load 3s ease;
+}
+
+@keyframes load{
+from{width:0}
+to{width:70%}
+}
+
+/* ranking */
+.ranking-table{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+border-radius:20px;
+padding:20px;
+overflow-x:auto;
+backdrop-filter:blur(10px);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+text-align:left;
+color:#c084fc;
+padding:15px;
+font-family:Orbitron;
+}
+
+td{
+padding:12px 15px;
+border-bottom:1px solid rgba(255,255,255,.08);
+vertical-align:top;
+}
+
+.rank{
+color:#7c5cff;
+font-weight:bold;
+}
+
+.player:hover{
+color:#3b82f6;
+text-shadow:0 0 10px #3b82f6;
+}
+
+/* footer */
+footer{
+text-align:center;
+padding:50px;
+border-top:1px solid rgba(255,255,255,.1);
+color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="grid"></div>
+
+<header>
+<div>
+<h1>VigoZX1</h1>
+
+<div class="subtitle">🚀 Rumo ao Supersonic Legends</div>
+
+<div class="tagline">
+"Jogando com coração, subindo com determinação"
+</div>
+
+<div class="buttons">
+<a class="btn btn-primary" href="https://www.tiktok.com/@vigozx1" target="_blank">Seguir TikTok</a>
+<a class="btn btn-secondary" href="#agenda">Ver Agenda</a>
+</div>
+</div>
+</header>
+
+<section>
+<h2 class="title">🏆 Sobre Mim</h2>
+
+<div class="card-grid">
+<div class="card">
+<h3>Rank Atual</h3>
+<p>Grand Champion</p>
+</div>
+
+<div class="card">
+<h3>Meta</h3>
+<p>Supersonic Legends</p>
+</div>
+
+<div class="card">
+<h3>Estilo</h3>
+<p>Competitivo • Ranked Grind • Streamer</p>
+</div>
+</div>
+</section>
+
+<section id="agenda">
+<h2 class="title">📅 Agenda das Lives</h2>
+
+<div class="card">
+<h3>Segunda a Sexta</h3>
+<p>🕖 19:00 - 22:00</p>
+<p>🔥 Meta: 30.000 likes</p>
+<p>🎮 Rocket League competitivo</p>
+</div>
+</section>
+
+<section>
+<h2 class="title">🚀 Progresso SSL</h2>
+
+<div class="card">
+<p>Grand Champion ➜ Supersonic Legends</p>
+<div class="progress">
+<div class="fill"></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">🔥 Inspirações</h2>
+
+<div class="card-grid">
+<div class="card"><h3>TonyBoy</h3><p>Freestyle BR</p></div>
+<div class="card"><h3>iShow</h3><p>Gameplay & conteúdo RL</p></div>
+<div class="card"><h3>JZR</h3><p>Freestyle lendário</p></div>
+<div class="card"><h3>Rizzo</h3><p>Ex-pro G2 Esports</p></div>
+<div class="card"><h3>Musty</h3><p>Conteúdo viral RL</p></div>
+<div class="card"><h3>Squishy</h3><p>Campeão mundial</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="title">⚡ Rocket League Rankings</h2>
+
+<div class="ranking-table">
+
+<table>
+<tr>
+<th>Rank</th>
+<th>Jogador</th>
+<th>Habilidades & Conquistas</th>
+</tr>
+
+<tr>
+<td class="rank">#1</td>
+<td class="player">Zen</td>
+<td>🏆 Melhor do mundo atual • ⚡ Mecânica completa • 🧠 Controle absoluto • 🏅 Campeão RLCS</td>
+</tr>
+
+<tr>
+<td class="rank">#2</td>
+<td class="player">Monkey Moon</td>
+<td>🏆 Campeão mundial RLCS • 🧠 Game IQ europeu • ⚔️ Consistência extrema</td>
+</tr>
+
+<tr>
+<td class="rank">#3</td>
+<td class="player">Vatira</td>
+<td>🧱 Melhor defensor do mundo • ⚔️ Challenges perfeitos • 🏆 Finalista de majors</td>
+</tr>
+
+<tr>
+<td class="rank">#4</td>
+<td class="player">Firstkiller</td>
+<td>⚡ Mecânico agressivo NA • 🎯 Dominante em 1v1 • 💥 Alto impacto competitivo</td>
+</tr>
+
+<tr>
+<td class="rank">#5</td>
+<td class="player">BeastMode</td>
+<td>🚀 Jogador explosivo NA • ⚡ Transições rápidas • 🏆 Destaque em LANs</td>
+</tr>
+
+<tr>
+<td class="rank">#6</td>
+<td class="player">Atow</td>
+<td>🎨 Mecânicas criativas • ⚡ Solo plays fortes • 📈 Crescimento rápido</td>
+</tr>
+
+<tr>
+<td class="rank">#7</td>
+<td class="player">RW9</td>
+<td>🎯 Melhor 1v1 do mundo • 🧠 Controle extremo • ⚡ Flicks impossíveis</td>
+</tr>
+
+<tr>
+<td class="rank">#8</td>
+<td class="player">Daniel</td>
+<td>🧠 Inteligência de jogo • 🎯 Forte em 1v1 • ⚡ Consistência alta</td>
+</tr>
+
+<tr>
+<td class="rank">#9</td>
+<td class="player">Dralii</td>
+<td>📈 Jovem promessa RLCS • ⚡ Mecânica limpa • 🏆 Destaque internacional</td>
+</tr>
+
+<tr>
+<td class="rank">#10</td>
+<td class="player">Oski</td>
+<td>⚡ Criatividade alta • 🎨 Mecânicas rápidas • 💥 Playmaker agressivo</td>
+</tr>
+
+</table>
+
+</div>
+</section>
+
+<footer>
+<p>VigoZX1 • Rocket League Live</p>
+<p>@vigozx1</p>
+<p>"A evolução começa quando você entra em campo."</p>
+</footer>
+
+</body>
+</html>
